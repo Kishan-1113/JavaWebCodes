@@ -38,6 +38,8 @@ public class UsersEntry {
     @DBRef
     private List<JournalEntry> jrnlEntrs = new ArrayList<>();
 
+    private List<String> roles;
+
     public List<JournalEntry> getJournalEntries() {
         return jrnlEntrs;
     }
